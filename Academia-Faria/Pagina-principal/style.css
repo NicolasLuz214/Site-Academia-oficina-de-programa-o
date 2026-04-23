@@ -1,0 +1,111 @@
+:root {
+    font-size: 10px;
+    
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: 0.2s;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: white;
+}
+
+section {
+    padding: 3rem 2rem;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.titulo {
+    color: black;
+}
+
+.header {
+    position: fixed;
+    background-color: white;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 99;
+    border-bottom: 0.1rem solid black;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.10);
+}
+
+.header section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.navbar a {
+    margin: 0 1rem;
+    font-size: 1.8rem;
+    color: black;
+}
+
+.navbar :hover {
+    color: #551A8B;
+    border-bottom: 0.1rem solid gray;
+    padding-bottom: 0.5rem;
+    font-size: 2rem;
+}
+
+.icon {
+    margin: 1rem;
+    cursor: pointer;
+}
+
+.icon :hover {
+    width: 40px;
+    height: 40px;
+}
+
+.btn {
+    background: #FFC000;
+    color: #fff;
+    padding: 1rem 3rem;
+    display: inline-block;
+    font-size: 1.7rem;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+
+.home-container {
+    background: url(../Pagina-principal/img/barra\ com\ peso.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.home-container section {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.conteudo {
+    max-width: 60rem;
+}
+
+.conteudo h3 {
+    color: white;
+    font-size: 6rem;
+}
+
+.conteudo p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    font-size: 2rem;
+    font-weight: 100;
+    line-height: 1.8;
+    padding: 1rem 0;
+}
